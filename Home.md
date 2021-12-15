@@ -32,5 +32,11 @@ Source : [Install OpenCV 3.4.4 on Ubuntu 18.04](https://learnopencv.com/install-
 * Open Terminal <br/>
 `echo "OpenCV installation by learnOpenCV.com"` <br/>
 `cvVersion="3.4.4"` <br/>
-`` <br/>2
-`
+`` <br/>
+`` <br/>
+`` <br/>
+`` <br/>
+`` <br/>
+`` <br/>
+`` <br/>
+`` <br/>
