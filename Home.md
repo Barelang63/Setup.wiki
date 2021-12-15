@@ -40,5 +40,5 @@ The Numbers that Come Out will be your Core Processor, Use `make -j4` that 4 cha
 Link : [Cuda Toolkit 10.2 Download](https://developer.nvidia.com/cuda-10.2-download-archive?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1804&target_type=deblocal)
 
 <br/>
-Atau bisa dengan Membuka Link [Cuda Toolkit](https://developer.nvidia.com) dengan Konfigurasi sebagai Berikut <br/> <br/>
-![Cuda](https://drive.google.com/file/d/1j7A-l1m-VEwNWgPIR8FKbWnhrbYyQuaz/view?usp=sharing)
+Atau bisa dengan Membuka Link [Cuda Toolkit](https://developer.nvidia.com) <br/>
+dengan Konfigurasi sebagai Berikut <br/> <br/>
