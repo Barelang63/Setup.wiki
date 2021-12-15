@@ -13,3 +13,9 @@
 5. Set Time to Jakarta
 6. Set Username and Password (Depend on User)
 
+## First Setup after Reboot
+1. Install Chrome Browser (Optional)
+2. Open Terminal with key Combination 
+Ctrl + Alt + T at one Time 
+`sudo apt-y update`
+`sudo apt-y upgrade`
