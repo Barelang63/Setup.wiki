@@ -4,3 +4,12 @@
 * Fan Start PWM : 30%
 * Fan High PWM : 75 %
 * Turn On Turbo Mode
+
+## How to Install Ubuntu 18.04 di Zotac
+1. Choose US Language
+2. Don't Connect to Network
+3. Choose Minimal Installation Check the Third Party Checkbox
+4. Choose Erase Disk and Install Ubuntu (Different Device > Different Allocation Disk)
+5. Set Time to Jakarta
+6. Set Username and Password (Depend on User)
+
