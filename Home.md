@@ -59,6 +59,34 @@ Source : [Install OpenCV 3.4.4 on Ubuntu 18.04](https://learnopencv.com/install-
 `sudo apt -y install libgtk2.0-dev libtbb-dev qt5-default` <br/>
 `sudo apt -y install libatlas-base-dev` <br/>
 `sudo apt -y install libfaac-dev libmp3lame-dev libtheora-dev` <br/>
+`sudo apt -y install libvorbis-dev libxvidcore-dev` <br/>
+`sudo apt -y install libopencore-amrnb-dev libopencore-amrwb-dev` <br/>
+`sudo apt -y install libavresample-dev` <br/>
+`sudo apt -y install x264 v4l-utils` <br/>
+`sudo apt -y install libprotobuf-dev protobuf-compiler` <br/>
+`sudo apt -y install libgoogle-glog-dev libgflags-dev` <br/>
+`sudo apt -y install libgphoto2-dev libeigen3-dev libhdf5-dev doxygen` <br/>
+
+`sudo apt -y install python3-dev python3-pip python3-venv` <br/>
+`sudo -H pip3 install -U pip numpy` <br/>
+`sudo apt -y install python3-testresources` <br/>
+`cd $cwd` <br/>
+`python3 -m venv OpenCV-"$cvVersion"-py3` <br/>
+`echo "# Virtual Environment Wrapper" >> ~/.bashrc` <br/>
+`echo "alias workoncv-$cvVersion=\"source $cwd/OpenCV-$cvVersion-py3/bin/activate\"" >> ~/.bashrc` <br/>
+`source "$cwd"/OpenCV-"$cvVersion"-py3/bin/activate` <br/>
+`pip install wheel numpy scipy matplotlib scikit-image scikit-learn ipython dlib` <br/>
+`deactivate` <br/>
+
+`` <br/>
+`` <br/>
+`` <br/>
+`` <br/>
+`` <br/>
+`` <br/>
+`` <br/>
+`` <br/>
+`` <br/>
 `` <br/>
 `` <br/>
 
