@@ -32,11 +32,35 @@ Source : [Install OpenCV 3.4.4 on Ubuntu 18.04](https://learnopencv.com/install-
 * Open Terminal <br/>
 `echo "OpenCV installation by learnOpenCV.com"` <br/>
 `cvVersion="3.4.4"` <br/>
+`rm -rf opencv/build` <br/>
+`rm -rf opencv_contrib/build` <br/>
+`mkdir installation` <br/>
+`mkdir installation/OpenCV-"$cvVersion"` <br/>
+`cwd=$(pwd)` <br/>
+`sudo apt -y update` <br/>
+`sudo apt -y upgrade` <br/>
+
+`sudo apt -y remove x264 libx264-dev` <br/>
+`sudo apt -y install build-essential checkinstall cmake pkg-config yasm` <br/>
+`sudo apt -y install git gfortran` <br/>
+`sudo apt -y install libjpeg8-dev libpng-dev` <br/>
+`sudo apt -y install software-properties-common` <br/>
+`sudo add-apt-repository "deb http://security.ubuntu.com/ubuntu xenial-security main"` <br/>
+`sudo apt -y update` <br/>
+`sudo apt -y install libjasper1` <br/>
+`sudo apt -y install libtiff-dev` <br/>
+`sudo apt -y install libavcodec-dev libavformat-dev libswscale-dev libdc1394-22-dev` <br/>
+`sudo apt -y install libxine2-dev libv4l-dev` <br/>
+`cd /usr/include/linux` <br/>
+`sudo ln -s -f ../libv4l1-videodev.h videodev.h` <br/>
+`cd "$cwd"` <br/>
+
+`sudo apt -y install libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev` <br/>
+`sudo apt -y install libgtk2.0-dev libtbb-dev qt5-default` <br/>
+`sudo apt -y install libatlas-base-dev` <br/>
+`sudo apt -y install libfaac-dev libmp3lame-dev libtheora-dev` <br/>
 `` <br/>
 `` <br/>
-`` <br/>
-`` <br/>
-`` <br/>
-`` <br/>
-`` <br/>
-`` <br/>
+
+
+***
