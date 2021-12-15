@@ -17,5 +17,5 @@
 1. Install Chrome Browser (Optional)
 2. Open Terminal with key Combination 
 Ctrl + Alt + T at one Time 
-`sudo apt-y update
-sudo apt-y upgrade`
+`sudo apt-y update'
+'sudo apt-y upgrade`
