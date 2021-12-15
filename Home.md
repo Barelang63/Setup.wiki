@@ -13,6 +13,8 @@
 5. Set Time to Jakarta
 6. Set Username and Password (Depend on User)
 
+***
+
 # Ubuntu Setup
 ## First Setup after Reboot
 1. Install Chrome Browser (Optional)
@@ -26,8 +28,17 @@ Press Ctrl + Alt + T at one Time <br/>
 6. Reboot
 7. Make Sure in Setting > Details, The VGA Hardware is Shown
 
-## Install OpenCV 3.4.4
-Paste All the Code on Textbox to Terminal <br/>
-Do it until Step 5 <br/><br/>
+## Installing OpenCV 3.4.4
 Link : [Install OpenCV 3.4.4 on Ubuntu 18.04](https://learnopencv.com/install-opencv-3-4-4-on-ubuntu-18-04/) <br/>
-***
+
+Paste All the Code on Textbox to Terminal <br/>
+Do it until Step 5 <br/> <br/>
+In the Last Step 5, Before do `make -j4`, Check first your Core Processor with typing `nproc` in Terminal. <br/>
+The Numbers that Come Out will be your Core Processor, Use `make -j4` that 4 changes to your Core Processor to Faster Process. <br/> <br/>
+
+## Installing Cuda
+Link : [Cuda Toolkit 10.2 Download](https://developer.nvidia.com/cuda-10.2-download-archive?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1804&target_type=deblocal)
+
+<br/>
+Atau bisa dengan Membuka Link [Cuda Toolkit](https://developer.nvidia.com) dengan Konfigurasi sebagai Berikut <br/> <br/>
+![Cuda](https://drive.google.com/file/d/1j7A-l1m-VEwNWgPIR8FKbWnhrbYyQuaz/view?usp=sharing)
