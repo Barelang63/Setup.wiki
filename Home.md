@@ -16,6 +16,6 @@
 ## First Setup after Reboot
 1. Install Chrome Browser (Optional)
 2. Open Terminal with key Combination 
-Ctrl + Alt + T at one Time 
-`sudo apt-y update'
-'sudo apt-y upgrade`
+Ctrl + Alt + T at one Time <br/>
+`sudo apt-y update`<br/>
+`sudo apt-y upgrade`
