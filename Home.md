@@ -20,8 +20,10 @@
 1. Install Chrome Browser (Optional)
 2. Open Terminal <br/>
 Press Ctrl + Alt + T at one Time <br/>
-`sudo apt-y update` <br/>
-`sudo apt-y upgrade`
+```
+sudo apt-y update <br/>
+sudo apt-y upgrade
+```
 3. Open Software & Updates
 4. Choose Additional & Updates
 5. Choose Nvidia-driver-460-server (Zotac) then Apply Changes
