@@ -18,10 +18,10 @@
 # Ubuntu Setup
 ## First Setup after Reboot
 1. Install Chrome Browser (Optional)
-2. Open Terminal <br/>
-Press Ctrl + Alt + T at one Time <br/>
+2. Open Terminal
+Press Ctrl + Alt + T at one Time
 ```
-sudo apt-y update <br/>
+sudo apt-y update
 sudo apt-y upgrade
 ```
 3. Open Software & Updates
@@ -30,17 +30,19 @@ sudo apt-y upgrade
 6. Reboot
 7. Make Sure in Setting > Details, The VGA Hardware is Shown
 
-## Installing OpenCV 3.4.4
-Link : [Install OpenCV 3.4.4 on Ubuntu 18.04](https://learnopencv.com/install-opencv-3-4-4-on-ubuntu-18-04/) <br/>
+## Install OpenCV 3.4.4
+Link : [Install OpenCV 3.4.4 on Ubuntu 18.04](https://learnopencv.com/install-opencv-3-4-4-on-ubuntu-18-04/)
 
-Paste All the Code on Textbox to Terminal <br/>
-Do it until Step 5 <br/> <br/>
-In the Last Step 5, Before do `make -j4`, Check first your Core Processor with typing `nproc` in Terminal. <br/>
-The Numbers that Come Out will be your Core Processor, Use `make -j4` that 4 changes to your Core Processor to Faster Process. <br/> <br/>
+Paste All the Code on Textbox to Terminal
+Do it until Step 5
 
-## Installing Cuda
+In the Last Step 5, Before do `make -j4`, Check first your Core Processor with typing `nproc` in Terminal.
+The Numbers that Come Out will be your Core Processor, Use `make -j4` that 4 changes to your Core Processor to Faster Process.
+
+## Install Cuda
 Link : [Cuda Toolkit 10.2 Download](https://developer.nvidia.com/cuda-10.2-download-archive?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1804&target_type=deblocal)
 
-<br/>
-Atau bisa dengan Membuka Link [Cuda Toolkit](https://developer.nvidia.com) <br/>
-dengan Konfigurasi sebagai Berikut <br/> <br/>
+Atau bisa dengan Membuka Link [Cuda Toolkit](https://developer.nvidia.com)
+dengan Konfigurasi sebagai Berikut
+
+![~](https://drive.google.com/file/d/1j7A-l1m-VEwNWgPIR8FKbWnhrbYyQuaz/view?usp=sharing)
